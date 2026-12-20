@@ -1,9 +1,9 @@
+
 # Code of Conduct
 
 ## Our Pledge
 
-We are committed to making this project a welcoming,
-friendly, and inclusive environment for everyone.
+We are committed to making this project a welcoming, friendly, and inclusive environment for everyone.
 
 ## Our Standards
 
@@ -23,20 +23,13 @@ The following behaviors are not allowed:
 - Insulting or offensive comments.
 - Personal attacks or threats.
 - Sharing others' private information without permission.
-- Any inappropriate or unprofessional behavior.
-
-## Responsibilities
-
-Project maintainers are responsible for enforcing
-this Code of Conduct and maintaining a safe community.
 
 ## Enforcement
 
-Violations of this Code of Conduct may result in
-warnings, temporary restrictions, or permanent removal
-from the project.
+Project maintainers are responsible for enforcing this Code of Conduct.
 
-## Our Commitment
+Any contributor who violates these guidelines may be removed from the project.
 
-We encourage everyone to collaborate respectfully
-and contribute positively to this project.
+## Conclusion
+
+All contributors are expected to follow this Code of Conduct to maintain a respectful, friendly, and inclusive community.
